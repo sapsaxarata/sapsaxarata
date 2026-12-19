@@ -14,7 +14,7 @@ $\text{\color{#802e89} ⠀⸝⸝⠀⠀ do not copy or take inspo  ๋ ࣭ ⭑⠀
 $\text{\color{#802e89}    ͝ ꒡⠀† ݁ ⠀ ⏝∔⏝ ⠀ ݁ †⠀꒡ ͝
 }$
 
-$\text{\color{#802e89}   String Theory
+$\text{\color{#802e89}   PUNK TACTICS
 }$
 
 $\text{\color{#802e89}
