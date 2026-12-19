@@ -17,8 +17,7 @@ $\text{\color{#802e89}    ͝ ꒡⠀† ݁ ⠀ ⏝∔⏝ ⠀ ݁ †⠀꒡ ͝
 $\text{\color{#802e89}   High Enough
 }$
 
-$\text{\color{#802e89}    K.Flay
-}$
+
 
 $\text{\color{#802e89}
 ㅤ◁ㅤ ❚❚ ㅤ▷ ㅤ
