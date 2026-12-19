@@ -2,7 +2,7 @@ a repository that is a work in progress.
 
 <div align="center">
   
-<img width="322" height="179" alt="fwaxwell" src="https://github.com/user-attachments/assets/a77ee6b6-c8f4-4bac-bc95-647f6355b4e3" />
+<img width="496" height="180" alt="flwaxwell" src="https://github.com/user-attachments/assets/93a45de0-6cec-4f25-9760-9b50219760e1" />
 
 
   $\text{\color{#802e89} 𓏴𓏴⠀E S T P 𓏵
@@ -23,7 +23,7 @@ $\text{\color{#802e89}
 
 
 
-<img width="322" height="247" alt="fsoulvester" src="https://github.com/user-attachments/assets/768d813c-3683-43f2-98e2-513a1fa96e44" />
+<img width="496" height="251" alt="flsoulvester" src="https://github.com/user-attachments/assets/ba8beeb3-3e0d-4ba8-8798-52392ea660c2" />
 
 
 
